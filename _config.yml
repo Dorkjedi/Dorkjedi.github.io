@@ -12,7 +12,7 @@ description: 'The home for things I believe are worthy of a Dork Jedi.
 
 '
 baseurl: ''
-url: http://dorkjedi.github.io
+url: https://dorkjedi.github.io
 twitter_username: hoagie
 github_username: dorkjedi
 markdown: kramdown
